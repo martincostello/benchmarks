@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796088171794,
+  "lastUpdated": 1796174411088,
   "repoUrl": "https://github.com/martincostello/benchmarks-demo",
   "entries": {
     "DotNetBenchmarks.IndexOfAnyBenchmarks": [
@@ -33477,6 +33477,57 @@
             "bytesAllocated": 0
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "martincostello"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "4f9d785ddf872fdf1aebd6840ea819cd85c7a907",
+          "message": "Update launch path (#315)\n\nUpdate launch path for artifacts output.",
+          "timestamp": "2026-11-28T11:06:25Z",
+          "url": "https://github.com/martincostello/benchmarks-demo/commit/4f9d785ddf872fdf1aebd6840ea819cd85c7a907"
+        },
+        "date": 1796174411088,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "DotNetBenchmarks.IndexOfAnyBenchmarks.IndexOfAny_String",
+            "value": 5.322903087096555,
+            "unit": "ns",
+            "range": "± 0.00666394168742613",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "DotNetBenchmarks.IndexOfAnyBenchmarks.IndexOfAny_Span_Array",
+            "value": 5.349404061834018,
+            "unit": "ns",
+            "range": "± 0.009489029786685104",
+            "bytesAllocated": 0
+          },
+          {
+            "name": "DotNetBenchmarks.IndexOfAnyBenchmarks.IndexOfAny_Span_Two_Chars",
+            "value": 4.703154677381883,
+            "unit": "ns",
+            "range": "± 0.007224805647343671",
+            "bytesAllocated": 0
+          }
+        ]
       }
     ],
     "DotNetBenchmarks.HashBenchmarks": [
@@ -61036,6 +61087,50 @@
             "value": 6223.267771584647,
             "unit": "ns",
             "range": "± 11.336099518352043",
+            "bytesAllocated": 56
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "martincostello"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "4f9d785ddf872fdf1aebd6840ea819cd85c7a907",
+          "message": "Update launch path (#315)\n\nUpdate launch path for artifacts output.",
+          "timestamp": "2026-11-28T11:06:25Z",
+          "url": "https://github.com/martincostello/benchmarks-demo/commit/4f9d785ddf872fdf1aebd6840ea819cd85c7a907"
+        },
+        "date": 1796174411088,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "DotNetBenchmarks.HashBenchmarks.Sha256ComputeHash",
+            "value": 7098.6850019182475,
+            "unit": "ns",
+            "range": "± 19.758348690539542",
+            "bytesAllocated": 248
+          },
+          {
+            "name": "DotNetBenchmarks.HashBenchmarks.Sha256HashData",
+            "value": 6913.358787536621,
+            "unit": "ns",
+            "range": "± 10.252723907196847",
             "bytesAllocated": 56
           }
         ]
@@ -88601,6 +88696,50 @@
             "bytesAllocated": 120
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "martincostello"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "4f9d785ddf872fdf1aebd6840ea819cd85c7a907",
+          "message": "Update launch path (#315)\n\nUpdate launch path for artifacts output.",
+          "timestamp": "2026-11-28T11:06:25Z",
+          "url": "https://github.com/martincostello/benchmarks-demo/commit/4f9d785ddf872fdf1aebd6840ea819cd85c7a907"
+        },
+        "date": 1796174411088,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "DotNetBenchmarks.ILoggerFactoryBenchmarks.CreateLogger_Generic",
+            "value": 38.28119641350162,
+            "unit": "ns",
+            "range": "± 1.1683226500461088",
+            "bytesAllocated": 144
+          },
+          {
+            "name": "DotNetBenchmarks.ILoggerFactoryBenchmarks.CreateLogger_Type",
+            "value": 31.940347952502115,
+            "unit": "ns",
+            "range": "± 0.37316529386232017",
+            "bytesAllocated": 120
+          }
+        ]
       }
     ],
     "DotNetBenchmarks.TodoAppBenchmarks": [
@@ -116099,6 +116238,50 @@
             "unit": "ns",
             "range": "± 955.2045607023208",
             "bytesAllocated": 3006
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "martincostello"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "4f9d785ddf872fdf1aebd6840ea819cd85c7a907",
+          "message": "Update launch path (#315)\n\nUpdate launch path for artifacts output.",
+          "timestamp": "2026-11-28T11:06:25Z",
+          "url": "https://github.com/martincostello/benchmarks-demo/commit/4f9d785ddf872fdf1aebd6840ea819cd85c7a907"
+        },
+        "date": 1796174411088,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "DotNetBenchmarks.TodoAppBenchmarks.GetAllTodos",
+            "value": 111891.1667236328,
+            "unit": "ns",
+            "range": "± 719.2669092140777",
+            "bytesAllocated": 3264
+          },
+          {
+            "name": "DotNetBenchmarks.TodoAppBenchmarks.GetOneTodo",
+            "value": 110509.36432291666,
+            "unit": "ns",
+            "range": "± 996.3244063985622",
+            "bytesAllocated": 3032
           }
         ]
       }
