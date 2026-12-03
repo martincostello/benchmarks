@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796195142844,
+  "lastUpdated": 1796280999683,
   "repoUrl": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks",
   "entries": {
     "ASP.NET Core OpenTelemetry Benchmarks": [
@@ -341884,6 +341884,786 @@
             "unit": "ns",
             "range": "± 311.02520699184",
             "bytesAllocated": 2449
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "71d73755be576d7634118f84995f47f04cedd832",
+          "message": "Bump OpenTelemetry (#623)\n\n| datasource | package                                           | from              | to                |\n| ---------- | ------------------------------------------------- | ----------------- | ----------------- |\n| nuget      | OpenTelemetry.Exporter.Prometheus.AspNetCore      | 1.21.0-beta.1.65  | 1.21.0-beta.1.79  |\n| nuget      | OpenTelemetry.Instrumentation.EntityFrameworkCore | 1.21.0-beta.2.30  | 1.21.0-beta.2.46  |\n| nuget      | OpenTelemetry.Instrumentation.Http                | 1.21.1-alpha.0.78 | 1.21.1-alpha.0.94 |\n| nuget      | OpenTelemetry.Instrumentation.SqlClient           | 1.21.1-alpha.0.69 | 1.21.1-alpha.0.85 |\n| nuget      | OpenTelemetry.Instrumentation.StackExchangeRedis  | 1.21.0-beta.1.70  | 1.21.0-beta.1.86  |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T06:30:04Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/71d73755be576d7634118f84995f47f04cedd832"
+        },
+        "date": 1796280999683,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Baseline",
+            "value": 44864.817217145646,
+            "unit": "ns",
+            "range": "± 336.0977520411186",
+            "bytesAllocated": 1930
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.AllTelemetry",
+            "value": 51849.25578526088,
+            "unit": "ns",
+            "range": "± 249.8397444512899",
+            "bytesAllocated": 3530
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Logs",
+            "value": 51830.859802246094,
+            "unit": "ns",
+            "range": "± 268.49281573483313",
+            "bytesAllocated": 3530
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Metrics",
+            "value": 44991.77553885324,
+            "unit": "ns",
+            "range": "± 368.7324662010535",
+            "bytesAllocated": 1930
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Traces",
+            "value": 47367.12228597005,
+            "unit": "ns",
+            "range": "± 329.61212604624114",
+            "bytesAllocated": 2449
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "71d73755be576d7634118f84995f47f04cedd832",
+          "message": "Bump OpenTelemetry (#623)\n\n| datasource | package                                           | from              | to                |\n| ---------- | ------------------------------------------------- | ----------------- | ----------------- |\n| nuget      | OpenTelemetry.Exporter.Prometheus.AspNetCore      | 1.21.0-beta.1.65  | 1.21.0-beta.1.79  |\n| nuget      | OpenTelemetry.Instrumentation.EntityFrameworkCore | 1.21.0-beta.2.30  | 1.21.0-beta.2.46  |\n| nuget      | OpenTelemetry.Instrumentation.Http                | 1.21.1-alpha.0.78 | 1.21.1-alpha.0.94 |\n| nuget      | OpenTelemetry.Instrumentation.SqlClient           | 1.21.1-alpha.0.69 | 1.21.1-alpha.0.85 |\n| nuget      | OpenTelemetry.Instrumentation.StackExchangeRedis  | 1.21.0-beta.1.70  | 1.21.0-beta.1.86  |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T06:30:04Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/71d73755be576d7634118f84995f47f04cedd832"
+        },
+        "date": 1796280999683,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Baseline",
+            "value": 44845.87889753069,
+            "unit": "ns",
+            "range": "± 447.63635206265093",
+            "bytesAllocated": 1946
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Logs",
+            "value": 51043.75453839983,
+            "unit": "ns",
+            "range": "± 389.45219261059117",
+            "bytesAllocated": 3554
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.AllTelemetry",
+            "value": 51346.985517229354,
+            "unit": "ns",
+            "range": "± 314.47755436730336",
+            "bytesAllocated": 3578
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Metrics",
+            "value": 45343.607221330916,
+            "unit": "ns",
+            "range": "± 476.61966519526396",
+            "bytesAllocated": 1970
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Traces",
+            "value": 44877.696838378906,
+            "unit": "ns",
+            "range": "± 533.0203409913687",
+            "bytesAllocated": 1946
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "71d73755be576d7634118f84995f47f04cedd832",
+          "message": "Bump OpenTelemetry (#623)\n\n| datasource | package                                           | from              | to                |\n| ---------- | ------------------------------------------------- | ----------------- | ----------------- |\n| nuget      | OpenTelemetry.Exporter.Prometheus.AspNetCore      | 1.21.0-beta.1.65  | 1.21.0-beta.1.79  |\n| nuget      | OpenTelemetry.Instrumentation.EntityFrameworkCore | 1.21.0-beta.2.30  | 1.21.0-beta.2.46  |\n| nuget      | OpenTelemetry.Instrumentation.Http                | 1.21.1-alpha.0.78 | 1.21.1-alpha.0.94 |\n| nuget      | OpenTelemetry.Instrumentation.SqlClient           | 1.21.1-alpha.0.69 | 1.21.1-alpha.0.85 |\n| nuget      | OpenTelemetry.Instrumentation.StackExchangeRedis  | 1.21.0-beta.1.70  | 1.21.0-beta.1.86  |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T06:30:04Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/71d73755be576d7634118f84995f47f04cedd832"
+        },
+        "date": 1796280999683,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Baseline",
+            "value": 169527.7630521334,
+            "unit": "ns",
+            "range": "± 1164.1889906461215",
+            "bytesAllocated": 2684
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.AllTelemetry",
+            "value": 179518.20890299478,
+            "unit": "ns",
+            "range": "± 882.8718540019472",
+            "bytesAllocated": 4585
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Logs",
+            "value": 179816.53459284856,
+            "unit": "ns",
+            "range": "± 511.70908140782564",
+            "bytesAllocated": 4276
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Metrics",
+            "value": 170559.93718610491,
+            "unit": "ns",
+            "range": "± 779.0215515342097",
+            "bytesAllocated": 2676
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Traces",
+            "value": 171225.678128756,
+            "unit": "ns",
+            "range": "± 1021.4272756412538",
+            "bytesAllocated": 3843
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "71d73755be576d7634118f84995f47f04cedd832",
+          "message": "Bump OpenTelemetry (#623)\n\n| datasource | package                                           | from              | to                |\n| ---------- | ------------------------------------------------- | ----------------- | ----------------- |\n| nuget      | OpenTelemetry.Exporter.Prometheus.AspNetCore      | 1.21.0-beta.1.65  | 1.21.0-beta.1.79  |\n| nuget      | OpenTelemetry.Instrumentation.EntityFrameworkCore | 1.21.0-beta.2.30  | 1.21.0-beta.2.46  |\n| nuget      | OpenTelemetry.Instrumentation.Http                | 1.21.1-alpha.0.78 | 1.21.1-alpha.0.94 |\n| nuget      | OpenTelemetry.Instrumentation.SqlClient           | 1.21.1-alpha.0.69 | 1.21.1-alpha.0.85 |\n| nuget      | OpenTelemetry.Instrumentation.StackExchangeRedis  | 1.21.0-beta.1.70  | 1.21.0-beta.1.86  |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T06:30:04Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/71d73755be576d7634118f84995f47f04cedd832"
+        },
+        "date": 1796280999683,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Baseline",
+            "value": 43686.123330252514,
+            "unit": "ns",
+            "range": "± 631.7733185977479",
+            "bytesAllocated": 1938
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Logs",
+            "value": 50650.7336730957,
+            "unit": "ns",
+            "range": "± 231.14708240870513",
+            "bytesAllocated": 3538
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.AllTelemetry",
+            "value": 51633.59051949637,
+            "unit": "ns",
+            "range": "± 358.40541062053734",
+            "bytesAllocated": 3562
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Metrics",
+            "value": 44358.103572300504,
+            "unit": "ns",
+            "range": "± 287.66021328346216",
+            "bytesAllocated": 1962
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Traces",
+            "value": 43573.14816720145,
+            "unit": "ns",
+            "range": "± 271.4778979207263",
+            "bytesAllocated": 1938
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "71d73755be576d7634118f84995f47f04cedd832",
+          "message": "Bump OpenTelemetry (#623)\n\n| datasource | package                                           | from              | to                |\n| ---------- | ------------------------------------------------- | ----------------- | ----------------- |\n| nuget      | OpenTelemetry.Exporter.Prometheus.AspNetCore      | 1.21.0-beta.1.65  | 1.21.0-beta.1.79  |\n| nuget      | OpenTelemetry.Instrumentation.EntityFrameworkCore | 1.21.0-beta.2.30  | 1.21.0-beta.2.46  |\n| nuget      | OpenTelemetry.Instrumentation.Http                | 1.21.1-alpha.0.78 | 1.21.1-alpha.0.94 |\n| nuget      | OpenTelemetry.Instrumentation.SqlClient           | 1.21.1-alpha.0.69 | 1.21.1-alpha.0.85 |\n| nuget      | OpenTelemetry.Instrumentation.StackExchangeRedis  | 1.21.0-beta.1.70  | 1.21.0-beta.1.86  |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T06:30:04Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/71d73755be576d7634118f84995f47f04cedd832"
+        },
+        "date": 1796280999683,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Baseline",
+            "value": 43178.10566980699,
+            "unit": "ns",
+            "range": "± 848.0512237444347",
+            "bytesAllocated": 1922
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Logs",
+            "value": 51577.0328125,
+            "unit": "ns",
+            "range": "± 552.7706657341388",
+            "bytesAllocated": 3593
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.AllTelemetry",
+            "value": 51081.53608485631,
+            "unit": "ns",
+            "range": "± 223.02033479608235",
+            "bytesAllocated": 3574
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Metrics",
+            "value": 43725.10213059645,
+            "unit": "ns",
+            "range": "± 460.31100830051776",
+            "bytesAllocated": 1922
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Traces",
+            "value": 43435.61190999349,
+            "unit": "ns",
+            "range": "± 336.0211174473216",
+            "bytesAllocated": 1922
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "71d73755be576d7634118f84995f47f04cedd832",
+          "message": "Bump OpenTelemetry (#623)\n\n| datasource | package                                           | from              | to                |\n| ---------- | ------------------------------------------------- | ----------------- | ----------------- |\n| nuget      | OpenTelemetry.Exporter.Prometheus.AspNetCore      | 1.21.0-beta.1.65  | 1.21.0-beta.1.79  |\n| nuget      | OpenTelemetry.Instrumentation.EntityFrameworkCore | 1.21.0-beta.2.30  | 1.21.0-beta.2.46  |\n| nuget      | OpenTelemetry.Instrumentation.Http                | 1.21.1-alpha.0.78 | 1.21.1-alpha.0.94 |\n| nuget      | OpenTelemetry.Instrumentation.SqlClient           | 1.21.1-alpha.0.69 | 1.21.1-alpha.0.85 |\n| nuget      | OpenTelemetry.Instrumentation.StackExchangeRedis  | 1.21.0-beta.1.70  | 1.21.0-beta.1.86  |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T06:30:04Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/71d73755be576d7634118f84995f47f04cedd832"
+        },
+        "date": 1796280999683,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Baseline",
+            "value": 1528019.8409090908,
+            "unit": "ns",
+            "range": "± 14777.257536136225",
+            "bytesAllocated": 131086
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Logs",
+            "value": 1572490.0579166668,
+            "unit": "ns",
+            "range": "± 21435.533237266296",
+            "bytesAllocated": 137884
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.AllTelemetry",
+            "value": 1656332.3359375,
+            "unit": "ns",
+            "range": "± 11631.400838754113",
+            "bytesAllocated": 158086
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Metrics",
+            "value": 1571479.2100243506,
+            "unit": "ns",
+            "range": "± 9314.985679822072",
+            "bytesAllocated": 136261
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Traces",
+            "value": 1629367.597291667,
+            "unit": "ns",
+            "range": "± 19545.327751009616",
+            "bytesAllocated": 155203
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "71d73755be576d7634118f84995f47f04cedd832",
+          "message": "Bump OpenTelemetry (#623)\n\n| datasource | package                                           | from              | to                |\n| ---------- | ------------------------------------------------- | ----------------- | ----------------- |\n| nuget      | OpenTelemetry.Exporter.Prometheus.AspNetCore      | 1.21.0-beta.1.65  | 1.21.0-beta.1.79  |\n| nuget      | OpenTelemetry.Instrumentation.EntityFrameworkCore | 1.21.0-beta.2.30  | 1.21.0-beta.2.46  |\n| nuget      | OpenTelemetry.Instrumentation.Http                | 1.21.1-alpha.0.78 | 1.21.1-alpha.0.94 |\n| nuget      | OpenTelemetry.Instrumentation.SqlClient           | 1.21.1-alpha.0.69 | 1.21.1-alpha.0.85 |\n| nuget      | OpenTelemetry.Instrumentation.StackExchangeRedis  | 1.21.0-beta.1.70  | 1.21.0-beta.1.86  |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T06:30:04Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/71d73755be576d7634118f84995f47f04cedd832"
+        },
+        "date": 1796280999683,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Baseline",
+            "value": 91266.70593261719,
+            "unit": "ns",
+            "range": "± 959.8917697818005",
+            "bytesAllocated": 4867
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Logs",
+            "value": 109587.95706612723,
+            "unit": "ns",
+            "range": "± 841.2954005119017",
+            "bytesAllocated": 9619
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.AllTelemetry",
+            "value": 122378.77955845425,
+            "unit": "ns",
+            "range": "± 866.4956131099009",
+            "bytesAllocated": 12798
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Metrics",
+            "value": 101741.84392089843,
+            "unit": "ns",
+            "range": "± 1395.6376276850726",
+            "bytesAllocated": 6389
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Traces",
+            "value": 107312.9435190054,
+            "unit": "ns",
+            "range": "± 735.9412224716693",
+            "bytesAllocated": 7883
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "71d73755be576d7634118f84995f47f04cedd832",
+          "message": "Bump OpenTelemetry (#623)\n\n| datasource | package                                           | from              | to                |\n| ---------- | ------------------------------------------------- | ----------------- | ----------------- |\n| nuget      | OpenTelemetry.Exporter.Prometheus.AspNetCore      | 1.21.0-beta.1.65  | 1.21.0-beta.1.79  |\n| nuget      | OpenTelemetry.Instrumentation.EntityFrameworkCore | 1.21.0-beta.2.30  | 1.21.0-beta.2.46  |\n| nuget      | OpenTelemetry.Instrumentation.Http                | 1.21.1-alpha.0.78 | 1.21.1-alpha.0.94 |\n| nuget      | OpenTelemetry.Instrumentation.SqlClient           | 1.21.1-alpha.0.69 | 1.21.1-alpha.0.85 |\n| nuget      | OpenTelemetry.Instrumentation.StackExchangeRedis  | 1.21.0-beta.1.70  | 1.21.0-beta.1.86  |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T06:30:04Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/71d73755be576d7634118f84995f47f04cedd832"
+        },
+        "date": 1796280999683,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Baseline",
+            "value": 523684.73193359375,
+            "unit": "ns",
+            "range": "± 5015.829398150029",
+            "bytesAllocated": 82096
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Logs",
+            "value": 533818.0708705357,
+            "unit": "ns",
+            "range": "± 3692.8004414755246",
+            "bytesAllocated": 83854
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.AllTelemetry",
+            "value": 537487.4207682292,
+            "unit": "ns",
+            "range": "± 3280.768591169992",
+            "bytesAllocated": 84356
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Metrics",
+            "value": 530548.2994140625,
+            "unit": "ns",
+            "range": "± 5111.959979647679",
+            "bytesAllocated": 82139
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Traces",
+            "value": 540771.2122395834,
+            "unit": "ns",
+            "range": "± 5931.0712373161505",
+            "bytesAllocated": 84918
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "71d73755be576d7634118f84995f47f04cedd832",
+          "message": "Bump OpenTelemetry (#623)\n\n| datasource | package                                           | from              | to                |\n| ---------- | ------------------------------------------------- | ----------------- | ----------------- |\n| nuget      | OpenTelemetry.Exporter.Prometheus.AspNetCore      | 1.21.0-beta.1.65  | 1.21.0-beta.1.79  |\n| nuget      | OpenTelemetry.Instrumentation.EntityFrameworkCore | 1.21.0-beta.2.30  | 1.21.0-beta.2.46  |\n| nuget      | OpenTelemetry.Instrumentation.Http                | 1.21.1-alpha.0.78 | 1.21.1-alpha.0.94 |\n| nuget      | OpenTelemetry.Instrumentation.SqlClient           | 1.21.1-alpha.0.69 | 1.21.1-alpha.0.85 |\n| nuget      | OpenTelemetry.Instrumentation.StackExchangeRedis  | 1.21.0-beta.1.70  | 1.21.0-beta.1.86  |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T06:30:04Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/71d73755be576d7634118f84995f47f04cedd832"
+        },
+        "date": 1796280999683,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Baseline",
+            "value": 43681.82649113582,
+            "unit": "ns",
+            "range": "± 303.0505535089605",
+            "bytesAllocated": 1938
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Logs",
+            "value": 49801.81001935686,
+            "unit": "ns",
+            "range": "± 360.95094703585596",
+            "bytesAllocated": 3538
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.AllTelemetry",
+            "value": 50826.16726888021,
+            "unit": "ns",
+            "range": "± 365.6762865648539",
+            "bytesAllocated": 3538
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Metrics",
+            "value": 43997.12122395833,
+            "unit": "ns",
+            "range": "± 366.61937786566534",
+            "bytesAllocated": 1938
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Traces",
+            "value": 43596.13701985677,
+            "unit": "ns",
+            "range": "± 327.1830651962462",
+            "bytesAllocated": 1938
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "71d73755be576d7634118f84995f47f04cedd832",
+          "message": "Bump OpenTelemetry (#623)\n\n| datasource | package                                           | from              | to                |\n| ---------- | ------------------------------------------------- | ----------------- | ----------------- |\n| nuget      | OpenTelemetry.Exporter.Prometheus.AspNetCore      | 1.21.0-beta.1.65  | 1.21.0-beta.1.79  |\n| nuget      | OpenTelemetry.Instrumentation.EntityFrameworkCore | 1.21.0-beta.2.30  | 1.21.0-beta.2.46  |\n| nuget      | OpenTelemetry.Instrumentation.Http                | 1.21.1-alpha.0.78 | 1.21.1-alpha.0.94 |\n| nuget      | OpenTelemetry.Instrumentation.SqlClient           | 1.21.1-alpha.0.69 | 1.21.1-alpha.0.85 |\n| nuget      | OpenTelemetry.Instrumentation.StackExchangeRedis  | 1.21.0-beta.1.70  | 1.21.0-beta.1.86  |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T06:30:04Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/71d73755be576d7634118f84995f47f04cedd832"
+        },
+        "date": 1796280999683,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Baseline",
+            "value": 393017.081640625,
+            "unit": "ns",
+            "range": "± 1832.946192140751",
+            "bytesAllocated": 7099
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.AllTelemetry",
+            "value": 419810.72400841344,
+            "unit": "ns",
+            "range": "± 2483.5602794584133",
+            "bytesAllocated": 11138
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Logs",
+            "value": 405948.5892578125,
+            "unit": "ns",
+            "range": "± 2005.0152908031105",
+            "bytesAllocated": 9237
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Metrics",
+            "value": 405207.0772986779,
+            "unit": "ns",
+            "range": "± 1758.8980166263677",
+            "bytesAllocated": 8811
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Traces",
+            "value": 407120.7223933293,
+            "unit": "ns",
+            "range": "± 1925.4352484547965",
+            "bytesAllocated": 10068
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "71d73755be576d7634118f84995f47f04cedd832",
+          "message": "Bump OpenTelemetry (#623)\n\n| datasource | package                                           | from              | to                |\n| ---------- | ------------------------------------------------- | ----------------- | ----------------- |\n| nuget      | OpenTelemetry.Exporter.Prometheus.AspNetCore      | 1.21.0-beta.1.65  | 1.21.0-beta.1.79  |\n| nuget      | OpenTelemetry.Instrumentation.EntityFrameworkCore | 1.21.0-beta.2.30  | 1.21.0-beta.2.46  |\n| nuget      | OpenTelemetry.Instrumentation.Http                | 1.21.1-alpha.0.78 | 1.21.1-alpha.0.94 |\n| nuget      | OpenTelemetry.Instrumentation.SqlClient           | 1.21.1-alpha.0.69 | 1.21.1-alpha.0.85 |\n| nuget      | OpenTelemetry.Instrumentation.StackExchangeRedis  | 1.21.0-beta.1.70  | 1.21.0-beta.1.86  |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T06:30:04Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/71d73755be576d7634118f84995f47f04cedd832"
+        },
+        "date": 1796280999683,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Baseline",
+            "value": 478506.41929408483,
+            "unit": "ns",
+            "range": "± 3618.58418752512",
+            "bytesAllocated": 43986
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Logs",
+            "value": 490467.4443359375,
+            "unit": "ns",
+            "range": "± 1503.4009622635544",
+            "bytesAllocated": 46631
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.AllTelemetry",
+            "value": 500423.3262416295,
+            "unit": "ns",
+            "range": "± 4884.617026298752",
+            "bytesAllocated": 49082
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Metrics",
+            "value": 476408.72678786056,
+            "unit": "ns",
+            "range": "± 5419.530944046147",
+            "bytesAllocated": 43984
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Traces",
+            "value": 504945.73179408483,
+            "unit": "ns",
+            "range": "± 7522.880571291832",
+            "bytesAllocated": 50567
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "71d73755be576d7634118f84995f47f04cedd832",
+          "message": "Bump OpenTelemetry (#623)\n\n| datasource | package                                           | from              | to                |\n| ---------- | ------------------------------------------------- | ----------------- | ----------------- |\n| nuget      | OpenTelemetry.Exporter.Prometheus.AspNetCore      | 1.21.0-beta.1.65  | 1.21.0-beta.1.79  |\n| nuget      | OpenTelemetry.Instrumentation.EntityFrameworkCore | 1.21.0-beta.2.30  | 1.21.0-beta.2.46  |\n| nuget      | OpenTelemetry.Instrumentation.Http                | 1.21.1-alpha.0.78 | 1.21.1-alpha.0.94 |\n| nuget      | OpenTelemetry.Instrumentation.SqlClient           | 1.21.1-alpha.0.69 | 1.21.1-alpha.0.85 |\n| nuget      | OpenTelemetry.Instrumentation.StackExchangeRedis  | 1.21.0-beta.1.70  | 1.21.0-beta.1.86  |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T06:30:04Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/71d73755be576d7634118f84995f47f04cedd832"
+        },
+        "date": 1796280999683,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Baseline",
+            "value": 43441.987797037764,
+            "unit": "ns",
+            "range": "± 386.4348543294868",
+            "bytesAllocated": 1922
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Logs",
+            "value": 50764.81816813151,
+            "unit": "ns",
+            "range": "± 414.05800932334995",
+            "bytesAllocated": 3514
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.AllTelemetry",
+            "value": 53420.22505540114,
+            "unit": "ns",
+            "range": "± 506.91356720639686",
+            "bytesAllocated": 3566
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Metrics",
+            "value": 49002.61153157552,
+            "unit": "ns",
+            "range": "± 466.06722320128847",
+            "bytesAllocated": 1970
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Traces",
+            "value": 50667.19810133714,
+            "unit": "ns",
+            "range": "± 241.11544647748738",
+            "bytesAllocated": 3129
           }
         ]
       }
