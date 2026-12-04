@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796366102749,
+  "lastUpdated": 1796392206702,
   "repoUrl": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks",
   "entries": {
     "ASP.NET Core OpenTelemetry Benchmarks": [
@@ -344224,6 +344224,786 @@
             "unit": "ns",
             "range": "± 3417.653987698117",
             "bytesAllocated": 50572
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f4459b3c1bfe043234e219d827a36362cbdbf5cd",
+          "message": "Bump grafana/otel-lgtm Docker tag to v0.42.0 (#626)\n\n| datasource | package           | from   | to     |\n| ---------- | ----------------- | ------ | ------ |\n| docker     | grafana/otel-lgtm | 0.41.2 | 0.42.0 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T13:22:17Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/f4459b3c1bfe043234e219d827a36362cbdbf5cd"
+        },
+        "date": 1796392206702,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Baseline",
+            "value": 33742.47198486328,
+            "unit": "ns",
+            "range": "± 527.6059733872477",
+            "bytesAllocated": 1930
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.AllTelemetry",
+            "value": 35515.79515380859,
+            "unit": "ns",
+            "range": "± 546.4202945276494",
+            "bytesAllocated": 3530
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Logs",
+            "value": 35258.3470589774,
+            "unit": "ns",
+            "range": "± 543.6391223836822",
+            "bytesAllocated": 3530
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Metrics",
+            "value": 32987.257786342074,
+            "unit": "ns",
+            "range": "± 500.96029657607335",
+            "bytesAllocated": 1930
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Traces",
+            "value": 36410.54357571072,
+            "unit": "ns",
+            "range": "± 746.3282094827437",
+            "bytesAllocated": 2449
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f4459b3c1bfe043234e219d827a36362cbdbf5cd",
+          "message": "Bump grafana/otel-lgtm Docker tag to v0.42.0 (#626)\n\n| datasource | package           | from   | to     |\n| ---------- | ----------------- | ------ | ------ |\n| docker     | grafana/otel-lgtm | 0.41.2 | 0.42.0 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T13:22:17Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/f4459b3c1bfe043234e219d827a36362cbdbf5cd"
+        },
+        "date": 1796392206702,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Baseline",
+            "value": 118041.45523507254,
+            "unit": "ns",
+            "range": "± 2741.0073122045937",
+            "bytesAllocated": 2665
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.AllTelemetry",
+            "value": 130158.09568568638,
+            "unit": "ns",
+            "range": "± 1397.5077615040805",
+            "bytesAllocated": 4581
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Logs",
+            "value": 126854.17855398996,
+            "unit": "ns",
+            "range": "± 2010.851570364063",
+            "bytesAllocated": 4265
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Metrics",
+            "value": 122895.96056315103,
+            "unit": "ns",
+            "range": "± 2199.857772895161",
+            "bytesAllocated": 2659
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Traces",
+            "value": 125875.35935058593,
+            "unit": "ns",
+            "range": "± 2821.828903058905",
+            "bytesAllocated": 3795
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f4459b3c1bfe043234e219d827a36362cbdbf5cd",
+          "message": "Bump grafana/otel-lgtm Docker tag to v0.42.0 (#626)\n\n| datasource | package           | from   | to     |\n| ---------- | ----------------- | ------ | ------ |\n| docker     | grafana/otel-lgtm | 0.41.2 | 0.42.0 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T13:22:17Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/f4459b3c1bfe043234e219d827a36362cbdbf5cd"
+        },
+        "date": 1796392206702,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Baseline",
+            "value": 34858.70140165441,
+            "unit": "ns",
+            "range": "± 691.7307574367987",
+            "bytesAllocated": 1946
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Logs",
+            "value": 38444.463695707775,
+            "unit": "ns",
+            "range": "± 883.5373321770334",
+            "bytesAllocated": 3554
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.AllTelemetry",
+            "value": 40260.243158976235,
+            "unit": "ns",
+            "range": "± 1021.9739517228085",
+            "bytesAllocated": 3578
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Metrics",
+            "value": 33716.794860839844,
+            "unit": "ns",
+            "range": "± 240.91126242408012",
+            "bytesAllocated": 1969
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Traces",
+            "value": 33981.89774576823,
+            "unit": "ns",
+            "range": "± 595.3692591430114",
+            "bytesAllocated": 1946
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f4459b3c1bfe043234e219d827a36362cbdbf5cd",
+          "message": "Bump grafana/otel-lgtm Docker tag to v0.42.0 (#626)\n\n| datasource | package           | from   | to     |\n| ---------- | ----------------- | ------ | ------ |\n| docker     | grafana/otel-lgtm | 0.41.2 | 0.42.0 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T13:22:17Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/f4459b3c1bfe043234e219d827a36362cbdbf5cd"
+        },
+        "date": 1796392206702,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Baseline",
+            "value": 33437.186397007536,
+            "unit": "ns",
+            "range": "± 493.1729443517892",
+            "bytesAllocated": 1937
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Logs",
+            "value": 39304.8438527177,
+            "unit": "ns",
+            "range": "± 1396.0055272815403",
+            "bytesAllocated": 3538
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.AllTelemetry",
+            "value": 39898.535897391186,
+            "unit": "ns",
+            "range": "± 949.7042928912286",
+            "bytesAllocated": 3562
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Metrics",
+            "value": 33343.03523036412,
+            "unit": "ns",
+            "range": "± 413.3819523063987",
+            "bytesAllocated": 1962
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Traces",
+            "value": 32784.50773710363,
+            "unit": "ns",
+            "range": "± 658.5712867303129",
+            "bytesAllocated": 1938
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f4459b3c1bfe043234e219d827a36362cbdbf5cd",
+          "message": "Bump grafana/otel-lgtm Docker tag to v0.42.0 (#626)\n\n| datasource | package           | from   | to     |\n| ---------- | ----------------- | ------ | ------ |\n| docker     | grafana/otel-lgtm | 0.41.2 | 0.42.0 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T13:22:17Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/f4459b3c1bfe043234e219d827a36362cbdbf5cd"
+        },
+        "date": 1796392206702,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Baseline",
+            "value": 32612.59431340144,
+            "unit": "ns",
+            "range": "± 526.7341431710412",
+            "bytesAllocated": 1922
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Logs",
+            "value": 40801.377587359886,
+            "unit": "ns",
+            "range": "± 991.5828543538414",
+            "bytesAllocated": 3593
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.AllTelemetry",
+            "value": 40789.21724155971,
+            "unit": "ns",
+            "range": "± 1158.2877022459672",
+            "bytesAllocated": 3574
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Metrics",
+            "value": 34946.87612711589,
+            "unit": "ns",
+            "range": "± 371.66089290932126",
+            "bytesAllocated": 1922
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Traces",
+            "value": 34395.35414777483,
+            "unit": "ns",
+            "range": "± 396.0807908855775",
+            "bytesAllocated": 1922
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f4459b3c1bfe043234e219d827a36362cbdbf5cd",
+          "message": "Bump grafana/otel-lgtm Docker tag to v0.42.0 (#626)\n\n| datasource | package           | from   | to     |\n| ---------- | ----------------- | ------ | ------ |\n| docker     | grafana/otel-lgtm | 0.41.2 | 0.42.0 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T13:22:17Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/f4459b3c1bfe043234e219d827a36362cbdbf5cd"
+        },
+        "date": 1796392206702,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Baseline",
+            "value": 1462276.9296552162,
+            "unit": "ns",
+            "range": "± 79811.39495041406",
+            "bytesAllocated": 131131
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Logs",
+            "value": 1443910.154971591,
+            "unit": "ns",
+            "range": "± 31662.294461844962",
+            "bytesAllocated": 137836
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.AllTelemetry",
+            "value": 1554518.0991847822,
+            "unit": "ns",
+            "range": "± 38883.11546898249",
+            "bytesAllocated": 157875
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Metrics",
+            "value": 1564399.0230516975,
+            "unit": "ns",
+            "range": "± 76740.24077815894",
+            "bytesAllocated": 136298
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Traces",
+            "value": 1532271.1553933662,
+            "unit": "ns",
+            "range": "± 77474.95697654101",
+            "bytesAllocated": 155196
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f4459b3c1bfe043234e219d827a36362cbdbf5cd",
+          "message": "Bump grafana/otel-lgtm Docker tag to v0.42.0 (#626)\n\n| datasource | package           | from   | to     |\n| ---------- | ----------------- | ------ | ------ |\n| docker     | grafana/otel-lgtm | 0.41.2 | 0.42.0 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T13:22:17Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/f4459b3c1bfe043234e219d827a36362cbdbf5cd"
+        },
+        "date": 1796392206702,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Baseline",
+            "value": 448980.9949815538,
+            "unit": "ns",
+            "range": "± 7925.936784182851",
+            "bytesAllocated": 82130
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Logs",
+            "value": 458258.2989257813,
+            "unit": "ns",
+            "range": "± 11954.354333779724",
+            "bytesAllocated": 83916
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.AllTelemetry",
+            "value": 474857.18505859375,
+            "unit": "ns",
+            "range": "± 10797.09619322223",
+            "bytesAllocated": 84377
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Metrics",
+            "value": 428776.77045036765,
+            "unit": "ns",
+            "range": "± 8651.273070189669",
+            "bytesAllocated": 82122
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Traces",
+            "value": 452109.79345703125,
+            "unit": "ns",
+            "range": "± 5338.024266253388",
+            "bytesAllocated": 85114
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f4459b3c1bfe043234e219d827a36362cbdbf5cd",
+          "message": "Bump grafana/otel-lgtm Docker tag to v0.42.0 (#626)\n\n| datasource | package           | from   | to     |\n| ---------- | ----------------- | ------ | ------ |\n| docker     | grafana/otel-lgtm | 0.41.2 | 0.42.0 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T13:22:17Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/f4459b3c1bfe043234e219d827a36362cbdbf5cd"
+        },
+        "date": 1796392206702,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Baseline",
+            "value": 34427.0823703342,
+            "unit": "ns",
+            "range": "± 499.5770356218777",
+            "bytesAllocated": 1938
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Logs",
+            "value": 35950.358501727766,
+            "unit": "ns",
+            "range": "± 420.5222540748136",
+            "bytesAllocated": 3538
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.AllTelemetry",
+            "value": 35827.62619222005,
+            "unit": "ns",
+            "range": "± 534.7201742316826",
+            "bytesAllocated": 3538
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Metrics",
+            "value": 33968.88689749582,
+            "unit": "ns",
+            "range": "± 348.0657875141417",
+            "bytesAllocated": 1938
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Traces",
+            "value": 33990.116263834636,
+            "unit": "ns",
+            "range": "± 430.3593315917596",
+            "bytesAllocated": 1937
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f4459b3c1bfe043234e219d827a36362cbdbf5cd",
+          "message": "Bump grafana/otel-lgtm Docker tag to v0.42.0 (#626)\n\n| datasource | package           | from   | to     |\n| ---------- | ----------------- | ------ | ------ |\n| docker     | grafana/otel-lgtm | 0.41.2 | 0.42.0 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T13:22:17Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/f4459b3c1bfe043234e219d827a36362cbdbf5cd"
+        },
+        "date": 1796392206702,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Baseline",
+            "value": 378224.987475903,
+            "unit": "ns",
+            "range": "± 19146.04189651631",
+            "bytesAllocated": 43983
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Logs",
+            "value": 384757.34087775735,
+            "unit": "ns",
+            "range": "± 7520.789178334922",
+            "bytesAllocated": 46700
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.AllTelemetry",
+            "value": 397161.6939778646,
+            "unit": "ns",
+            "range": "± 6897.754567215264",
+            "bytesAllocated": 49082
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Metrics",
+            "value": 356276.7704702524,
+            "unit": "ns",
+            "range": "± 5079.723693864786",
+            "bytesAllocated": 43918
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Traces",
+            "value": 412060.9875217014,
+            "unit": "ns",
+            "range": "± 11195.464819009292",
+            "bytesAllocated": 50582
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f4459b3c1bfe043234e219d827a36362cbdbf5cd",
+          "message": "Bump grafana/otel-lgtm Docker tag to v0.42.0 (#626)\n\n| datasource | package           | from   | to     |\n| ---------- | ----------------- | ------ | ------ |\n| docker     | grafana/otel-lgtm | 0.41.2 | 0.42.0 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T13:22:17Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/f4459b3c1bfe043234e219d827a36362cbdbf5cd"
+        },
+        "date": 1796392206702,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Baseline",
+            "value": 69121.19639369419,
+            "unit": "ns",
+            "range": "± 1126.2740391595398",
+            "bytesAllocated": 4869
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Logs",
+            "value": 71625.99575195313,
+            "unit": "ns",
+            "range": "± 601.2779269160254",
+            "bytesAllocated": 9620
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.AllTelemetry",
+            "value": 77560.52250788762,
+            "unit": "ns",
+            "range": "± 802.1658980968441",
+            "bytesAllocated": 12798
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Metrics",
+            "value": 69965.24717494419,
+            "unit": "ns",
+            "range": "± 499.42366745981224",
+            "bytesAllocated": 6388
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Traces",
+            "value": 76407.88063151042,
+            "unit": "ns",
+            "range": "± 1280.6465807423344",
+            "bytesAllocated": 7880
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f4459b3c1bfe043234e219d827a36362cbdbf5cd",
+          "message": "Bump grafana/otel-lgtm Docker tag to v0.42.0 (#626)\n\n| datasource | package           | from   | to     |\n| ---------- | ----------------- | ------ | ------ |\n| docker     | grafana/otel-lgtm | 0.41.2 | 0.42.0 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T13:22:17Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/f4459b3c1bfe043234e219d827a36362cbdbf5cd"
+        },
+        "date": 1796392206702,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Baseline",
+            "value": 35224.81864206414,
+            "unit": "ns",
+            "range": "± 652.4426095200453",
+            "bytesAllocated": 1922
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Logs",
+            "value": 35305.27324276879,
+            "unit": "ns",
+            "range": "± 815.5216731026436",
+            "bytesAllocated": 3514
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.AllTelemetry",
+            "value": 43695.35547517475,
+            "unit": "ns",
+            "range": "± 922.2016994205597",
+            "bytesAllocated": 3566
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Metrics",
+            "value": 35934.71541248669,
+            "unit": "ns",
+            "range": "± 1332.4195324983225",
+            "bytesAllocated": 1969
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Traces",
+            "value": 38215.81605360243,
+            "unit": "ns",
+            "range": "± 1068.1135470262323",
+            "bytesAllocated": 3129
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "f4459b3c1bfe043234e219d827a36362cbdbf5cd",
+          "message": "Bump grafana/otel-lgtm Docker tag to v0.42.0 (#626)\n\n| datasource | package           | from   | to     |\n| ---------- | ----------------- | ------ | ------ |\n| docker     | grafana/otel-lgtm | 0.41.2 | 0.42.0 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T13:22:17Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/f4459b3c1bfe043234e219d827a36362cbdbf5cd"
+        },
+        "date": 1796392206702,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.0 (11.0.0, 11.0.26.53018)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Baseline",
+            "value": 298040.6591796875,
+            "unit": "ns",
+            "range": "± 4887.213865565127",
+            "bytesAllocated": 7064
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.AllTelemetry",
+            "value": 328444.9758157169,
+            "unit": "ns",
+            "range": "± 6562.155005856958",
+            "bytesAllocated": 11144
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Logs",
+            "value": 291141.1102539062,
+            "unit": "ns",
+            "range": "± 5372.514219801898",
+            "bytesAllocated": 9234
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Metrics",
+            "value": 290213.9113769531,
+            "unit": "ns",
+            "range": "± 4641.925205482709",
+            "bytesAllocated": 8808
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Traces",
+            "value": 295914.2784179688,
+            "unit": "ns",
+            "range": "± 4924.436097343905",
+            "bytesAllocated": 10061
           }
         ]
       }
