@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797062464113,
+  "lastUpdated": 1797254627704,
   "repoUrl": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks",
   "entries": {
     "ASP.NET Core OpenTelemetry Benchmarks": [
@@ -355923,6 +355923,786 @@
             "value": 76709.54947916667,
             "unit": "ns",
             "range": "± 559.0917363746001",
+            "bytesAllocated": 3129
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4",
+          "message": "Bump dependency AWSSDK.S3 to 4.1.4.3 (#644)\n\n| datasource | package   | from  | to      |\n| ---------- | --------- | ----- | ------- |\n| nuget      | AWSSDK.S3 | 4.1.4 | 4.1.4.3 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T12:55:24Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4"
+        },
+        "date": 1797254627704,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Baseline",
+            "value": 50382.927185058594,
+            "unit": "ns",
+            "range": "± 481.2659201290027",
+            "bytesAllocated": 1930
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.AllTelemetry",
+            "value": 51401.88561197917,
+            "unit": "ns",
+            "range": "± 266.91734775631505",
+            "bytesAllocated": 3530
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Logs",
+            "value": 51073.26953125,
+            "unit": "ns",
+            "range": "± 194.74125546204627",
+            "bytesAllocated": 3530
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Metrics",
+            "value": 51488.228544108075,
+            "unit": "ns",
+            "range": "± 956.4312952595252",
+            "bytesAllocated": 1930
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Traces",
+            "value": 51481.93441975911,
+            "unit": "ns",
+            "range": "± 325.71197360400106",
+            "bytesAllocated": 2449
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4",
+          "message": "Bump dependency AWSSDK.S3 to 4.1.4.3 (#644)\n\n| datasource | package   | from  | to      |\n| ---------- | --------- | ----- | ------- |\n| nuget      | AWSSDK.S3 | 4.1.4 | 4.1.4.3 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T12:55:24Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4"
+        },
+        "date": 1797254627704,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Baseline",
+            "value": 158227.04467773438,
+            "unit": "ns",
+            "range": "± 834.2827234486707",
+            "bytesAllocated": 2686
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.AllTelemetry",
+            "value": 164723.0981933594,
+            "unit": "ns",
+            "range": "± 1507.9243176740222",
+            "bytesAllocated": 4594
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Logs",
+            "value": 161981.4517540565,
+            "unit": "ns",
+            "range": "± 1015.3203941046037",
+            "bytesAllocated": 4293
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Metrics",
+            "value": 158003.64573567707,
+            "unit": "ns",
+            "range": "± 472.93572649069733",
+            "bytesAllocated": 2687
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Traces",
+            "value": 160164.4249093192,
+            "unit": "ns",
+            "range": "± 925.1065335358685",
+            "bytesAllocated": 3750
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4",
+          "message": "Bump dependency AWSSDK.S3 to 4.1.4.3 (#644)\n\n| datasource | package   | from  | to      |\n| ---------- | --------- | ----- | ------- |\n| nuget      | AWSSDK.S3 | 4.1.4 | 4.1.4.3 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T12:55:24Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4"
+        },
+        "date": 1797254627704,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Baseline",
+            "value": 52111.93505859375,
+            "unit": "ns",
+            "range": "± 316.54780101155905",
+            "bytesAllocated": 1946
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Logs",
+            "value": 53372.21735839844,
+            "unit": "ns",
+            "range": "± 417.7449732423586",
+            "bytesAllocated": 3554
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.AllTelemetry",
+            "value": 52474.33280843099,
+            "unit": "ns",
+            "range": "± 354.7438675333404",
+            "bytesAllocated": 3577
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Metrics",
+            "value": 52428.93437906901,
+            "unit": "ns",
+            "range": "± 331.3692351947522",
+            "bytesAllocated": 1970
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Traces",
+            "value": 50950.96463494552,
+            "unit": "ns",
+            "range": "± 1016.9448920542742",
+            "bytesAllocated": 1945
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4",
+          "message": "Bump dependency AWSSDK.S3 to 4.1.4.3 (#644)\n\n| datasource | package   | from  | to      |\n| ---------- | --------- | ----- | ------- |\n| nuget      | AWSSDK.S3 | 4.1.4 | 4.1.4.3 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T12:55:24Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4"
+        },
+        "date": 1797254627704,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Baseline",
+            "value": 51138.399584960935,
+            "unit": "ns",
+            "range": "± 681.2591339627528",
+            "bytesAllocated": 1938
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Logs",
+            "value": 51162.29115513393,
+            "unit": "ns",
+            "range": "± 210.5237248707744",
+            "bytesAllocated": 3538
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.AllTelemetry",
+            "value": 51426.00913085938,
+            "unit": "ns",
+            "range": "± 201.0347920620597",
+            "bytesAllocated": 3562
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Metrics",
+            "value": 50164.91935511998,
+            "unit": "ns",
+            "range": "± 438.37495384833034",
+            "bytesAllocated": 1962
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Traces",
+            "value": 49213.096179199216,
+            "unit": "ns",
+            "range": "± 406.4532402133795",
+            "bytesAllocated": 1938
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4",
+          "message": "Bump dependency AWSSDK.S3 to 4.1.4.3 (#644)\n\n| datasource | package   | from  | to      |\n| ---------- | --------- | ----- | ------- |\n| nuget      | AWSSDK.S3 | 4.1.4 | 4.1.4.3 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T12:55:24Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4"
+        },
+        "date": 1797254627704,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Baseline",
+            "value": 443428.0732421875,
+            "unit": "ns",
+            "range": "± 6749.107495838982",
+            "bytesAllocated": 7102
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.AllTelemetry",
+            "value": 459427.02716936386,
+            "unit": "ns",
+            "range": "± 3467.8398257233744",
+            "bytesAllocated": 11142
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Logs",
+            "value": 452937.6136393229,
+            "unit": "ns",
+            "range": "± 3786.17041707676",
+            "bytesAllocated": 9237
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Metrics",
+            "value": 440474.2681640625,
+            "unit": "ns",
+            "range": "± 6826.180657098606",
+            "bytesAllocated": 8809
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Traces",
+            "value": 445943.8251627604,
+            "unit": "ns",
+            "range": "± 6965.325375938986",
+            "bytesAllocated": 10069
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4",
+          "message": "Bump dependency AWSSDK.S3 to 4.1.4.3 (#644)\n\n| datasource | package   | from  | to      |\n| ---------- | --------- | ----- | ------- |\n| nuget      | AWSSDK.S3 | 4.1.4 | 4.1.4.3 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T12:55:24Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4"
+        },
+        "date": 1797254627704,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Baseline",
+            "value": 49048.962674654445,
+            "unit": "ns",
+            "range": "± 372.27907346844637",
+            "bytesAllocated": 1922
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Logs",
+            "value": 52698.96375819615,
+            "unit": "ns",
+            "range": "± 322.92705057170514",
+            "bytesAllocated": 3593
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.AllTelemetry",
+            "value": 52728.84216744559,
+            "unit": "ns",
+            "range": "± 217.5375780033724",
+            "bytesAllocated": 3574
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Metrics",
+            "value": 49472.595014299666,
+            "unit": "ns",
+            "range": "± 231.34273215444415",
+            "bytesAllocated": 1921
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Traces",
+            "value": 51344.75185139974,
+            "unit": "ns",
+            "range": "± 799.6402545117759",
+            "bytesAllocated": 1922
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4",
+          "message": "Bump dependency AWSSDK.S3 to 4.1.4.3 (#644)\n\n| datasource | package   | from  | to      |\n| ---------- | --------- | ----- | ------- |\n| nuget      | AWSSDK.S3 | 4.1.4 | 4.1.4.3 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T12:55:24Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4"
+        },
+        "date": 1797254627704,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Baseline",
+            "value": 105938.19277954102,
+            "unit": "ns",
+            "range": "± 806.206128809811",
+            "bytesAllocated": 4866
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Logs",
+            "value": 113779.05265590122,
+            "unit": "ns",
+            "range": "± 729.5812395658077",
+            "bytesAllocated": 9617
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.AllTelemetry",
+            "value": 119713.84047154018,
+            "unit": "ns",
+            "range": "± 621.5904118178312",
+            "bytesAllocated": 12798
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Metrics",
+            "value": 112475.22875976562,
+            "unit": "ns",
+            "range": "± 508.7491404586913",
+            "bytesAllocated": 6387
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Traces",
+            "value": 115931.5402750651,
+            "unit": "ns",
+            "range": "± 645.626483770107",
+            "bytesAllocated": 7882
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4",
+          "message": "Bump dependency AWSSDK.S3 to 4.1.4.3 (#644)\n\n| datasource | package   | from  | to      |\n| ---------- | --------- | ----- | ------- |\n| nuget      | AWSSDK.S3 | 4.1.4 | 4.1.4.3 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T12:55:24Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4"
+        },
+        "date": 1797254627704,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Baseline",
+            "value": 2118103.5569196427,
+            "unit": "ns",
+            "range": "± 12453.15780606721",
+            "bytesAllocated": 128244
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Logs",
+            "value": 2156914.80546875,
+            "unit": "ns",
+            "range": "± 20626.10418775792",
+            "bytesAllocated": 134940
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.AllTelemetry",
+            "value": 2329491.1741071427,
+            "unit": "ns",
+            "range": "± 18954.48511261905",
+            "bytesAllocated": 155080
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Metrics",
+            "value": 2180016.4361979165,
+            "unit": "ns",
+            "range": "± 19273.750522480208",
+            "bytesAllocated": 133306
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Traces",
+            "value": 2269393.2777423467,
+            "unit": "ns",
+            "range": "± 17060.208759534347",
+            "bytesAllocated": 152253
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4",
+          "message": "Bump dependency AWSSDK.S3 to 4.1.4.3 (#644)\n\n| datasource | package   | from  | to      |\n| ---------- | --------- | ----- | ------- |\n| nuget      | AWSSDK.S3 | 4.1.4 | 4.1.4.3 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T12:55:24Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4"
+        },
+        "date": 1797254627704,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Baseline",
+            "value": 51120.60267740885,
+            "unit": "ns",
+            "range": "± 488.0244358134133",
+            "bytesAllocated": 1937
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Logs",
+            "value": 51933.64527675084,
+            "unit": "ns",
+            "range": "± 372.2182788114964",
+            "bytesAllocated": 3538
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.AllTelemetry",
+            "value": 53108.16032307943,
+            "unit": "ns",
+            "range": "± 314.5669802337678",
+            "bytesAllocated": 3538
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Metrics",
+            "value": 51082.90279715402,
+            "unit": "ns",
+            "range": "± 388.8779340428321",
+            "bytesAllocated": 1938
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Traces",
+            "value": 51126.66755894252,
+            "unit": "ns",
+            "range": "± 426.40343557980424",
+            "bytesAllocated": 1938
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4",
+          "message": "Bump dependency AWSSDK.S3 to 4.1.4.3 (#644)\n\n| datasource | package   | from  | to      |\n| ---------- | --------- | ----- | ------- |\n| nuget      | AWSSDK.S3 | 4.1.4 | 4.1.4.3 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T12:55:24Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4"
+        },
+        "date": 1797254627704,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Baseline",
+            "value": 660498.2356305803,
+            "unit": "ns",
+            "range": "± 3712.570718267469",
+            "bytesAllocated": 82064
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Logs",
+            "value": 671512.2718098959,
+            "unit": "ns",
+            "range": "± 4609.851440193811",
+            "bytesAllocated": 83826
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.AllTelemetry",
+            "value": 679813.756640625,
+            "unit": "ns",
+            "range": "± 6405.435388069034",
+            "bytesAllocated": 84372
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Metrics",
+            "value": 659169.5916666667,
+            "unit": "ns",
+            "range": "± 7051.059316524845",
+            "bytesAllocated": 82105
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Traces",
+            "value": 677851.0077427456,
+            "unit": "ns",
+            "range": "± 5167.526226323177",
+            "bytesAllocated": 84941
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4",
+          "message": "Bump dependency AWSSDK.S3 to 4.1.4.3 (#644)\n\n| datasource | package   | from  | to      |\n| ---------- | --------- | ----- | ------- |\n| nuget      | AWSSDK.S3 | 4.1.4 | 4.1.4.3 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T12:55:24Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4"
+        },
+        "date": 1797254627704,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Baseline",
+            "value": 588101.8250558035,
+            "unit": "ns",
+            "range": "± 3352.5769552190304",
+            "bytesAllocated": 41084
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Logs",
+            "value": 606832.5235072544,
+            "unit": "ns",
+            "range": "± 8111.049739644285",
+            "bytesAllocated": 43800
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.AllTelemetry",
+            "value": 619548.8850446428,
+            "unit": "ns",
+            "range": "± 7079.551129123023",
+            "bytesAllocated": 46185
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Metrics",
+            "value": 580244.803515625,
+            "unit": "ns",
+            "range": "± 8188.788898095085",
+            "bytesAllocated": 41084
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Traces",
+            "value": 617801.1225911458,
+            "unit": "ns",
+            "range": "± 7599.929021542702",
+            "bytesAllocated": 47671
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4",
+          "message": "Bump dependency AWSSDK.S3 to 4.1.4.3 (#644)\n\n| datasource | package   | from  | to      |\n| ---------- | --------- | ----- | ------- |\n| nuget      | AWSSDK.S3 | 4.1.4 | 4.1.4.3 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T12:55:24Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/75e29ccbee51f5e9b4a0f9544b00cde4ca050eb4"
+        },
+        "date": 1797254627704,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Baseline",
+            "value": 48489.66532389323,
+            "unit": "ns",
+            "range": "± 422.8803772450844",
+            "bytesAllocated": 1922
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Logs",
+            "value": 49933.223828125,
+            "unit": "ns",
+            "range": "± 311.8080733572737",
+            "bytesAllocated": 3514
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.AllTelemetry",
+            "value": 54596.26276041667,
+            "unit": "ns",
+            "range": "± 559.4274536573784",
+            "bytesAllocated": 3566
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Metrics",
+            "value": 50126.620958600724,
+            "unit": "ns",
+            "range": "± 255.22527044149788",
+            "bytesAllocated": 1970
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Traces",
+            "value": 53613.61614583333,
+            "unit": "ns",
+            "range": "± 677.9373764260739",
             "bytesAllocated": 3129
           }
         ]
