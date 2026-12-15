@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797260692404,
+  "lastUpdated": 1797321421617,
   "repoUrl": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks",
   "entries": {
     "ASP.NET Core OpenTelemetry Benchmarks": [
@@ -357483,6 +357483,786 @@
             "value": 37339.11927897135,
             "unit": "ns",
             "range": "± 594.4826140150666",
+            "bytesAllocated": 3129
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34",
+          "message": "Bump github/codeql-action action to v4.39.7 (#649)\n\n| datasource  | package              | from    | to      |\n| ----------- | -------------------- | ------- | ------- |\n| github-tags | github/codeql-action | v4.39.6 | v4.39.7 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T07:27:22Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34"
+        },
+        "date": 1797321421617,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon Platinum 8370C CPU 2.80GHz",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Baseline",
+            "value": 51705.908382161455,
+            "unit": "ns",
+            "range": "± 530.1645574760165",
+            "bytesAllocated": 1930
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.AllTelemetry",
+            "value": 57090.57452392578,
+            "unit": "ns",
+            "range": "± 779.1392290689071",
+            "bytesAllocated": 3530
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Logs",
+            "value": 58566.49084472656,
+            "unit": "ns",
+            "range": "± 491.9198681598409",
+            "bytesAllocated": 3530
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Metrics",
+            "value": 53663.20429229736,
+            "unit": "ns",
+            "range": "± 1023.1210437330769",
+            "bytesAllocated": 1930
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.TraceBenchmarks.Traces",
+            "value": 53668.94206891741,
+            "unit": "ns",
+            "range": "± 410.1951959951942",
+            "bytesAllocated": 2449
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34",
+          "message": "Bump github/codeql-action action to v4.39.7 (#649)\n\n| datasource  | package              | from    | to      |\n| ----------- | -------------------- | ------- | ------- |\n| github-tags | github/codeql-action | v4.39.6 | v4.39.7 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T07:27:22Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34"
+        },
+        "date": 1797321421617,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon Platinum 8370C CPU 2.80GHz",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Baseline",
+            "value": 53078.13955453726,
+            "unit": "ns",
+            "range": "± 389.678359712817",
+            "bytesAllocated": 1946
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Logs",
+            "value": 57910.098205566406,
+            "unit": "ns",
+            "range": "± 410.87083079633027",
+            "bytesAllocated": 3554
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.AllTelemetry",
+            "value": 58022.89124145508,
+            "unit": "ns",
+            "range": "± 1322.4649599631562",
+            "bytesAllocated": 3578
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Metrics",
+            "value": 55579.8766511616,
+            "unit": "ns",
+            "range": "± 1138.9867793777296",
+            "bytesAllocated": 1969
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.PrometheusBenchmarks.Traces",
+            "value": 53706.023202078686,
+            "unit": "ns",
+            "range": "± 605.326625050414",
+            "bytesAllocated": 1946
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34",
+          "message": "Bump github/codeql-action action to v4.39.7 (#649)\n\n| datasource  | package              | from    | to      |\n| ----------- | -------------------- | ------- | ------- |\n| github-tags | github/codeql-action | v4.39.6 | v4.39.7 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T07:27:22Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34"
+        },
+        "date": 1797321421617,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon Platinum 8370C CPU 2.80GHz",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Baseline",
+            "value": 186587.73507254463,
+            "unit": "ns",
+            "range": "± 823.740343805853",
+            "bytesAllocated": 2689
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.AllTelemetry",
+            "value": 197120.13685825892,
+            "unit": "ns",
+            "range": "± 1170.393852181839",
+            "bytesAllocated": 4614
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Logs",
+            "value": 189064.44368489584,
+            "unit": "ns",
+            "range": "± 1152.9537160243294",
+            "bytesAllocated": 4295
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Metrics",
+            "value": 179311.90475260417,
+            "unit": "ns",
+            "range": "± 1084.4140489628032",
+            "bytesAllocated": 2698
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.RedisBenchmarks.Traces",
+            "value": 180060.53702799478,
+            "unit": "ns",
+            "range": "± 1800.5249230886166",
+            "bytesAllocated": 3821
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34",
+          "message": "Bump github/codeql-action action to v4.39.7 (#649)\n\n| datasource  | package              | from    | to      |\n| ----------- | -------------------- | ------- | ------- |\n| github-tags | github/codeql-action | v4.39.6 | v4.39.7 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T07:27:22Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34"
+        },
+        "date": 1797321421617,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon Platinum 8370C CPU 2.80GHz",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Baseline",
+            "value": 53172.75757242839,
+            "unit": "ns",
+            "range": "± 691.5615238833363",
+            "bytesAllocated": 1938
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Logs",
+            "value": 58321.06042801707,
+            "unit": "ns",
+            "range": "± 1280.1734048744902",
+            "bytesAllocated": 3538
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.AllTelemetry",
+            "value": 56056.32823079427,
+            "unit": "ns",
+            "range": "± 1022.8735114908078",
+            "bytesAllocated": 3561
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Metrics",
+            "value": 53620.535400390625,
+            "unit": "ns",
+            "range": "± 836.6175898627507",
+            "bytesAllocated": 1962
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.MetricBenchmarks.Traces",
+            "value": 50784.732946777345,
+            "unit": "ns",
+            "range": "± 478.5388410060136",
+            "bytesAllocated": 1938
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34",
+          "message": "Bump github/codeql-action action to v4.39.7 (#649)\n\n| datasource  | package              | from    | to      |\n| ----------- | -------------------- | ------- | ------- |\n| github-tags | github/codeql-action | v4.39.6 | v4.39.7 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T07:27:22Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34"
+        },
+        "date": 1797321421617,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon Platinum 8370C CPU 2.80GHz",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Baseline",
+            "value": 51535.35038874699,
+            "unit": "ns",
+            "range": "± 762.8514730169015",
+            "bytesAllocated": 1922
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Logs",
+            "value": 56289.96411743164,
+            "unit": "ns",
+            "range": "± 1291.4604921080631",
+            "bytesAllocated": 3593
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.AllTelemetry",
+            "value": 55207.568638392855,
+            "unit": "ns",
+            "range": "± 340.8422883577237",
+            "bytesAllocated": 3574
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Metrics",
+            "value": 53047.10270589193,
+            "unit": "ns",
+            "range": "± 847.349427494845",
+            "bytesAllocated": 1922
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.LogBenchmarks.Traces",
+            "value": 53047.96868489583,
+            "unit": "ns",
+            "range": "± 528.7490221734255",
+            "bytesAllocated": 1922
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34",
+          "message": "Bump github/codeql-action action to v4.39.7 (#649)\n\n| datasource  | package              | from    | to      |\n| ----------- | -------------------- | ------- | ------- |\n| github-tags | github/codeql-action | v4.39.6 | v4.39.7 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T07:27:22Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34"
+        },
+        "date": 1797321421617,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon Platinum 8370C CPU 2.80GHz",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Baseline",
+            "value": 109841.78904622396,
+            "unit": "ns",
+            "range": "± 1409.9890903410462",
+            "bytesAllocated": 4866
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Logs",
+            "value": 124519.22651367188,
+            "unit": "ns",
+            "range": "± 1059.364811386449",
+            "bytesAllocated": 9619
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.AllTelemetry",
+            "value": 130693.76742117746,
+            "unit": "ns",
+            "range": "± 833.1886106293604",
+            "bytesAllocated": 12799
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Metrics",
+            "value": 122232.20507342998,
+            "unit": "ns",
+            "range": "± 3252.0274576857055",
+            "bytesAllocated": 6388
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.HttpClientBenchmarks.Traces",
+            "value": 124780.55986328125,
+            "unit": "ns",
+            "range": "± 1485.399428511952",
+            "bytesAllocated": 7884
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34",
+          "message": "Bump github/codeql-action action to v4.39.7 (#649)\n\n| datasource  | package              | from    | to      |\n| ----------- | -------------------- | ------- | ------- |\n| github-tags | github/codeql-action | v4.39.6 | v4.39.7 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T07:27:22Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34"
+        },
+        "date": 1797321421617,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon Platinum 8370C CPU 2.80GHz",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Baseline",
+            "value": 489007.786063058,
+            "unit": "ns",
+            "range": "± 5131.586854341865",
+            "bytesAllocated": 7061
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.AllTelemetry",
+            "value": 516483.6015625,
+            "unit": "ns",
+            "range": "± 4063.546884500473",
+            "bytesAllocated": 11134
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Logs",
+            "value": 503637.7668108259,
+            "unit": "ns",
+            "range": "± 2552.393677721103",
+            "bytesAllocated": 9231
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Metrics",
+            "value": 502644.75558035716,
+            "unit": "ns",
+            "range": "± 3602.327710038971",
+            "bytesAllocated": 8803
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.SqlServerBenchmarks.Traces",
+            "value": 515137.6922325721,
+            "unit": "ns",
+            "range": "± 4604.826724108048",
+            "bytesAllocated": 10066
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34",
+          "message": "Bump github/codeql-action action to v4.39.7 (#649)\n\n| datasource  | package              | from    | to      |\n| ----------- | -------------------- | ------- | ------- |\n| github-tags | github/codeql-action | v4.39.6 | v4.39.7 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T07:27:22Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34"
+        },
+        "date": 1797321421617,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon Platinum 8370C CPU 2.80GHz",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Baseline",
+            "value": 2043987.6231770834,
+            "unit": "ns",
+            "range": "± 33294.65621086366",
+            "bytesAllocated": 128298
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Logs",
+            "value": 2069776.43203125,
+            "unit": "ns",
+            "range": "± 27987.6803578184",
+            "bytesAllocated": 134957
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.AllTelemetry",
+            "value": 2240632.3107142863,
+            "unit": "ns",
+            "range": "± 25855.8649490079",
+            "bytesAllocated": 155173
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Metrics",
+            "value": 2100905.977957589,
+            "unit": "ns",
+            "range": "± 29015.70620271533",
+            "bytesAllocated": 133338
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.KitchenSinkBenchmarks.Traces",
+            "value": 2188176.280691964,
+            "unit": "ns",
+            "range": "± 21731.82485148194",
+            "bytesAllocated": 152349
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34",
+          "message": "Bump github/codeql-action action to v4.39.7 (#649)\n\n| datasource  | package              | from    | to      |\n| ----------- | -------------------- | ------- | ------- |\n| github-tags | github/codeql-action | v4.39.6 | v4.39.7 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T07:27:22Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34"
+        },
+        "date": 1797321421617,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon Platinum 8370C CPU 2.80GHz",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Baseline",
+            "value": 649585.3559244792,
+            "unit": "ns",
+            "range": "± 6896.491185340045",
+            "bytesAllocated": 82051
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Logs",
+            "value": 659949.7243489583,
+            "unit": "ns",
+            "range": "± 5631.797459886095",
+            "bytesAllocated": 83785
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.AllTelemetry",
+            "value": 666516.3266276042,
+            "unit": "ns",
+            "range": "± 7821.632427905373",
+            "bytesAllocated": 84292
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Metrics",
+            "value": 638021.9199869792,
+            "unit": "ns",
+            "range": "± 4033.3008275168545",
+            "bytesAllocated": 82133
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.EFCoreBenchmarks.Traces",
+            "value": 665547.4662109375,
+            "unit": "ns",
+            "range": "± 5650.294756047452",
+            "bytesAllocated": 84939
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34",
+          "message": "Bump github/codeql-action action to v4.39.7 (#649)\n\n| datasource  | package              | from    | to      |\n| ----------- | -------------------- | ------- | ------- |\n| github-tags | github/codeql-action | v4.39.6 | v4.39.7 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T07:27:22Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34"
+        },
+        "date": 1797321421617,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon Platinum 8370C CPU 2.80GHz",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Baseline",
+            "value": 613794.9475661058,
+            "unit": "ns",
+            "range": "± 9913.563046916623",
+            "bytesAllocated": 41081
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Logs",
+            "value": 634227.9741908482,
+            "unit": "ns",
+            "range": "± 5956.8487078232865",
+            "bytesAllocated": 43805
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.AllTelemetry",
+            "value": 635390.0201171875,
+            "unit": "ns",
+            "range": "± 5221.051308615818",
+            "bytesAllocated": 46207
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Metrics",
+            "value": 601841.0359933035,
+            "unit": "ns",
+            "range": "± 4195.808230818949",
+            "bytesAllocated": 41083
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AwsBenchmarks.Traces",
+            "value": 635586.2542317709,
+            "unit": "ns",
+            "range": "± 4771.642171718821",
+            "bytesAllocated": 47707
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34",
+          "message": "Bump github/codeql-action action to v4.39.7 (#649)\n\n| datasource  | package              | from    | to      |\n| ----------- | -------------------- | ------- | ------- |\n| github-tags | github/codeql-action | v4.39.6 | v4.39.7 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T07:27:22Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34"
+        },
+        "date": 1797321421617,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon Platinum 8370C CPU 2.80GHz",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Baseline",
+            "value": 52297.811941707834,
+            "unit": "ns",
+            "range": "± 1667.5865595158875",
+            "bytesAllocated": 1938
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Logs",
+            "value": 56170.625980631514,
+            "unit": "ns",
+            "range": "± 623.537836534265",
+            "bytesAllocated": 3538
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.AllTelemetry",
+            "value": 57295.511949622116,
+            "unit": "ns",
+            "range": "± 1421.8271738100686",
+            "bytesAllocated": 3538
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Metrics",
+            "value": 53077.46747639974,
+            "unit": "ns",
+            "range": "± 850.0472499726579",
+            "bytesAllocated": 1937
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.DefaultBenchmarks.Traces",
+            "value": 53947.441886901855,
+            "unit": "ns",
+            "range": "± 1028.3274108510036",
+            "bytesAllocated": 1937
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34",
+          "message": "Bump github/codeql-action action to v4.39.7 (#649)\n\n| datasource  | package              | from    | to      |\n| ----------- | -------------------- | ------- | ------- |\n| github-tags | github/codeql-action | v4.39.6 | v4.39.7 |\n\nSigned-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T07:27:22Z",
+          "url": "https://github.com/martincostello/aspnetcore-opentelemetry-benchmarks/commit/9bd9ff1bbdf1554f3d1b1400c34fb019c2827d34"
+        },
+        "date": 1797321421617,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon Platinum 8370C CPU 2.80GHz",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Baseline",
+            "value": 52874.81910632906,
+            "unit": "ns",
+            "range": "± 2402.4684498044403",
+            "bytesAllocated": 1922
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Logs",
+            "value": 56979.902018229164,
+            "unit": "ns",
+            "range": "± 2046.709024778864",
+            "bytesAllocated": 3514
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.AllTelemetry",
+            "value": 58363.36357421875,
+            "unit": "ns",
+            "range": "± 829.5558439912802",
+            "bytesAllocated": 3566
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Metrics",
+            "value": 54168.86976841518,
+            "unit": "ns",
+            "range": "± 637.4378287568638",
+            "bytesAllocated": 1970
+          },
+          {
+            "name": "MartinCostello.AspNetCoreOpenTelemetry.Benchmarks.AspNetCoreBenchmarks.Traces",
+            "value": 57091.563000488284,
+            "unit": "ns",
+            "range": "± 2632.9729090390565",
             "bytesAllocated": 3129
           }
         ]
