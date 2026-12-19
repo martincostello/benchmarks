@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797627787210,
+  "lastUpdated": 1797699358400,
   "repoUrl": "https://github.com/martincostello/alexa-london-travel-site",
   "entries": {
     "LondonTravel.Site": [
@@ -58951,6 +58951,50 @@
             "unit": "ns",
             "range": "± 1137.5574709035054",
             "bytesAllocated": 31104
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "martincostello"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "5343a610b8c7f965a29236c4a8a0a676fae0aec9",
+          "message": "Improve performance and reduce allocations (#4917)\n\n- Pre-compute the Content Security Policy so that only the nonce is\n  inserted for each request, and avoid a closure for each response.\n- Scope Cosmos DB queries to the single logical partition and only\n  fetch the first matching document.\n- Do not return document content from Cosmos DB writes.\n- Use JSON source generation to serialize Cosmos DB documents.\n- Enable response compression for dynamic content served over HTTPS.\n- Do not build a service provider during startup to add HTTP clients.\n- Cache CDN URLs and review metadata used to render the layout.\n- Share the check that the Cosmos DB container exists between\n  concurrent callers.\n- Publish with ReadyToRun and disable concurrent garbage collection.\n- Remove unused response caching services.",
+          "timestamp": "2026-12-19T16:51:26Z",
+          "url": "https://github.com/martincostello/alexa-london-travel-site/commit/5343a610b8c7f965a29236c4a8a0a676fae0aec9"
+        },
+        "date": 1797699358400,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.LondonTravel.Site.Benchmarks.AppBenchmarks.Root",
+            "value": 375383.9510986328,
+            "unit": "ns",
+            "range": "± 7884.636990608446",
+            "bytesAllocated": 168185
+          },
+          {
+            "name": "MartinCostello.LondonTravel.Site.Benchmarks.AppBenchmarks.Version",
+            "value": 87810.52497558594,
+            "unit": "ns",
+            "range": "± 2280.5842879474285",
+            "bytesAllocated": 23734
           }
         ]
       }
