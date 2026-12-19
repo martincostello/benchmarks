@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797683808791,
+  "lastUpdated": 1797691476622,
   "repoUrl": "https://github.com/martincostello/costellobot",
   "entries": {
     "Costellobot": [
@@ -89469,6 +89469,57 @@
             "unit": "ns",
             "range": "± 2272.3737981825357",
             "bytesAllocated": 36854
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "martincostello"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "d3e1abe094b681d07b426e4103d8183a6d769c85",
+          "message": "Reduce memory usage and GitHub API requests (#4252)\n\n- Limit the cardinality of metrics to 500 data points instead of the default of 2,000, as the storage for every data point is allocated when an instrument is published.\n- Only retain the headers and UTF-8 body of webhooks in the history replayed to clients, instead of the body as a string and the deserialized payload.\n- Do not write webhooks to a channel that is never read from.\n- Only get the diff for a pull request if it is needed to determine the version of a dependency, instead of for every pull request.\n- Do not compile the regular expressions used to find a dependency's version in a commit message, as they are typically only used once.\n- Query for the security alerts for a badge at the same time instead of one after the other.",
+          "timestamp": "2026-12-19T14:39:50Z",
+          "url": "https://github.com/martincostello/costellobot/commit/d3e1abe094b681d07b426e4103d8183a6d769c85"
+        },
+        "date": 1797691476622,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.Costellobot.Benchmarks.AppBenchmarks.Root",
+            "value": 491750.43733723956,
+            "unit": "ns",
+            "range": "± 2880.731008908576",
+            "bytesAllocated": 37961
+          },
+          {
+            "name": "MartinCostello.Costellobot.Benchmarks.AppBenchmarks.Version",
+            "value": 211189.0014485677,
+            "unit": "ns",
+            "range": "± 1918.3396381974167",
+            "bytesAllocated": 17790
+          },
+          {
+            "name": "MartinCostello.Costellobot.Benchmarks.AppBenchmarks.Webhook",
+            "value": 328611.0212890625,
+            "unit": "ns",
+            "range": "± 3473.0863036308597",
+            "bytesAllocated": 37544
           }
         ]
       }
