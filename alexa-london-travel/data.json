@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797668850166,
+  "lastUpdated": 1797700066161,
   "repoUrl": "https://github.com/martincostello/alexa-london-travel",
   "entries": {
     "LondonTravel.Skill": [
@@ -76194,6 +76194,99 @@
             "unit": "ns",
             "range": "± 1129.353491698487",
             "bytesAllocated": 34630
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "martincostello"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "259af9dca9206692d86db67b4b63e17fe00b993c",
+          "message": "Improve cold start and reduce allocations (#2671)\n\n- Fetch secrets from AWS Secrets Manager concurrently using the client\n  directly, instead of sequentially via the caching library, which made\n  two requests per secret.\n- Resolve the services needed to handle requests during initialization\n  rather than on the first invocation.\n- Use singletons for the intents that call HTTP APIs so that their HTTP\n  clients are only created once.\n- Use SocketsHttpHandler with a pooled connection lifetime and only\n  apply the HTTP configuration to the skill's own HTTP clients.\n- Replace the standard resilience handler with a retry-only pipeline.\n- Set the authorization header per-request for the skill API.\n- Disable metrics support to reduce the size of the native binary.\n- Remove pass-through async state machines and LINQ usage.",
+          "timestamp": "2026-12-19T16:59:07Z",
+          "url": "https://github.com/martincostello/alexa-london-travel/commit/259af9dca9206692d86db67b4b63e17fe00b993c"
+        },
+        "date": 1797700066161,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "Intel Xeon 6975P-C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.LondonTravel.Skill.Benchmarks.AppBenchmarks.Cancel",
+            "value": 50106.83694661458,
+            "unit": "ns",
+            "range": "± 924.5684388528343",
+            "bytesAllocated": 33659
+          },
+          {
+            "name": "MartinCostello.LondonTravel.Skill.Benchmarks.AppBenchmarks.Commute",
+            "value": 233257.78056640626,
+            "unit": "ns",
+            "range": "± 3050.8562007458845",
+            "bytesAllocated": 53558
+          },
+          {
+            "name": "MartinCostello.LondonTravel.Skill.Benchmarks.AppBenchmarks.Disruption",
+            "value": 154030.2910330636,
+            "unit": "ns",
+            "range": "± 1640.5164905349932",
+            "bytesAllocated": 46009
+          },
+          {
+            "name": "MartinCostello.LondonTravel.Skill.Benchmarks.AppBenchmarks.Help",
+            "value": 51035.8575392503,
+            "unit": "ns",
+            "range": "± 674.1804319734858",
+            "bytesAllocated": 36774
+          },
+          {
+            "name": "MartinCostello.LondonTravel.Skill.Benchmarks.AppBenchmarks.Launch",
+            "value": 49803.816044108076,
+            "unit": "ns",
+            "range": "± 768.5325055263108",
+            "bytesAllocated": 34227
+          },
+          {
+            "name": "MartinCostello.LondonTravel.Skill.Benchmarks.AppBenchmarks.SessionEnded",
+            "value": 48249.33219807943,
+            "unit": "ns",
+            "range": "± 412.0474086853122",
+            "bytesAllocated": 33641
+          },
+          {
+            "name": "MartinCostello.LondonTravel.Skill.Benchmarks.AppBenchmarks.Status",
+            "value": 166205.53618915266,
+            "unit": "ns",
+            "range": "± 1138.761834858927",
+            "bytesAllocated": 45708
+          },
+          {
+            "name": "MartinCostello.LondonTravel.Skill.Benchmarks.AppBenchmarks.Stop",
+            "value": 47811.20810171274,
+            "unit": "ns",
+            "range": "± 565.9561913031644",
+            "bytesAllocated": 33703
+          },
+          {
+            "name": "MartinCostello.LondonTravel.Skill.Benchmarks.AppBenchmarks.UnknownIntent",
+            "value": 50177.54307861328,
+            "unit": "ns",
+            "range": "± 785.3186077113379",
+            "bytesAllocated": 34002
           }
         ]
       }
