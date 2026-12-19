@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797584702373,
+  "lastUpdated": 1797697788319,
   "repoUrl": "https://github.com/martincostello/api",
   "entries": {
     "API": [
@@ -84816,6 +84816,71 @@
             "unit": "ns",
             "range": "± 1323.1666749786827",
             "bytesAllocated": 26728
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "martincostello"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "2944c07c3db5473b6cfd7332544d80016b3fd85a",
+          "message": "Reduce per-request allocations (#3821)\n\n- Cache the HTML pages with the output cache, ignoring the query string.\n- Pre-compute the Cache-Control values for static files.\n- Cache the machine name and avoid allocating a Stopwatch per request.\n- Do not emit an empty X-Environment response header in production.\n- Avoid intermediate allocations when generating hashes and machine keys.\n- Limit the size of the request body for hash requests.\n- Use a named HttpClient for GitHub and dispose of the responses.\n- Add tests for the changed behaviour.",
+          "timestamp": "2026-12-19T16:20:09Z",
+          "url": "https://github.com/martincostello/api/commit/2944c07c3db5473b6cfd7332544d80016b3fd85a"
+        },
+        "date": 1797697788319,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.Api.Benchmarks.ApiBenchmarks.Root",
+            "value": 94483.01751387746,
+            "unit": "ns",
+            "range": "± 1890.6207174185101",
+            "bytesAllocated": 21981
+          },
+          {
+            "name": "MartinCostello.Api.Benchmarks.ApiBenchmarks.Version",
+            "value": 106357.04561699761,
+            "unit": "ns",
+            "range": "± 3538.421157546718",
+            "bytesAllocated": 15728
+          },
+          {
+            "name": "MartinCostello.Api.Benchmarks.ApiBenchmarks.Hash",
+            "value": 111775.0059308308,
+            "unit": "ns",
+            "range": "± 3992.319940715063",
+            "bytesAllocated": 14700
+          },
+          {
+            "name": "MartinCostello.Api.Benchmarks.ApiBenchmarks.Time",
+            "value": 87230.92723795572,
+            "unit": "ns",
+            "range": "± 1373.1992879630639",
+            "bytesAllocated": 11079
+          },
+          {
+            "name": "MartinCostello.Api.Benchmarks.ApiBenchmarks.OpenApi",
+            "value": 116191.23071289062,
+            "unit": "ns",
+            "range": "± 3246.2313018585482",
+            "bytesAllocated": 26116
           }
         ]
       }
