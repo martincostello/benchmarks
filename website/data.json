@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797684640212,
+  "lastUpdated": 1797690279052,
   "repoUrl": "https://github.com/martincostello/website",
   "entries": {
     "Website": [
@@ -79989,6 +79989,71 @@
             "unit": "ns",
             "range": "± 2408.301429552114",
             "bytesAllocated": 15481
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "martincostello"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "063fd5c92c58ec280bf9832e3a64cdabd4c245d7",
+          "message": "Improve page performance and caching (#3926)\n\n- Cache versioned static assets indefinitely outside of development.\n- Replace moment with Intl.RelativeTimeFormat.\n- Stop registering the Service Worker and replace it with a script\n  that removes the cache and unregisters itself.\n- Remove the Content-Security-Policy-Report-Only, Expect-CT and\n  X-XSS-Protection response headers and the options that fed them.\n- Replace clipboard.js with the Clipboard API.\n- Defer loading the Bootstrap script.\n- Make the redirect from www permanent.\n- Build the API links for the tools page once.\n- Remove the redundant noscript image fallbacks.",
+          "timestamp": "2026-12-19T14:18:52Z",
+          "url": "https://github.com/martincostello/website/commit/063fd5c92c58ec280bf9832e3a64cdabd4c245d7"
+        },
+        "date": 1797690279052,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.Website.Benchmarks.WebsiteBenchmarks.Root",
+            "value": 221140.47270507814,
+            "unit": "ns",
+            "range": "± 1689.7379685745582",
+            "bytesAllocated": 26668
+          },
+          {
+            "name": "MartinCostello.Website.Benchmarks.WebsiteBenchmarks.About",
+            "value": 229356.88191731772,
+            "unit": "ns",
+            "range": "± 1682.3038495726457",
+            "bytesAllocated": 27357
+          },
+          {
+            "name": "MartinCostello.Website.Benchmarks.WebsiteBenchmarks.Projects",
+            "value": 277741.03759765625,
+            "unit": "ns",
+            "range": "± 1836.307081206489",
+            "bytesAllocated": 49855
+          },
+          {
+            "name": "MartinCostello.Website.Benchmarks.WebsiteBenchmarks.Tools",
+            "value": 260074.66126302083,
+            "unit": "ns",
+            "range": "± 1802.5692110865507",
+            "bytesAllocated": 34867
+          },
+          {
+            "name": "MartinCostello.Website.Benchmarks.WebsiteBenchmarks.Version",
+            "value": 201934.05056966146,
+            "unit": "ns",
+            "range": "± 2438.442149066051",
+            "bytesAllocated": 12605
           }
         ]
       }
