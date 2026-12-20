@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797531467673,
+  "lastUpdated": 1797768882725,
   "repoUrl": "https://github.com/martincostello/openapi-extensions",
   "entries": {
     "OpenAPI Extensions": [
@@ -29670,6 +29670,50 @@
             "unit": "ns",
             "range": "± 12474.973678171047",
             "bytesAllocated": 828634
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "martincostello"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "4504ff1e85568a27ec7be91cb9bfa34ac544e265",
+          "message": "Reduce allocations when generating OpenAPI documents (#1095)\n\nReduce the work done by the transformers each time a document is generated.\n\n- Index the XML documentation once into a dictionary and release the\n  parsed document, instead of retaining it and running an XPath query\n  for each first lookup.\n- Cache XML documentation member names and schema descriptions rather\n  than rebuilding the strings on every request.\n- Resolve the endpoint method, its parameters and its example metadata\n  once per operation from a cache.\n- Serialize examples directly to a JsonNode without an intermediate\n  string.\n- Avoid allocations when removing StyleCop prefixes from descriptions.\n- Replace LINQ and capturing lambdas on hot paths with loops.\n\nAllocations for the TodoApp benchmarks are reduced by approximately 8%.",
+          "timestamp": "2026-12-20T12:11:32Z",
+          "url": "https://github.com/martincostello/openapi-extensions/commit/4504ff1e85568a27ec7be91cb9bfa34ac544e265"
+        },
+        "date": 1797768882725,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "INTEL XEON PLATINUM 8573C",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.OpenApi.OpenApiBenchmarks.GetOpenApiDocumentJson",
+            "value": 1567602.6294270833,
+            "unit": "ns",
+            "range": "± 14513.060602453665",
+            "bytesAllocated": 782476
+          },
+          {
+            "name": "MartinCostello.OpenApi.OpenApiBenchmarks.GetOpenApiDocumentYaml",
+            "value": 1667420.0115792411,
+            "unit": "ns",
+            "range": "± 10601.862252445675",
+            "bytesAllocated": 762422
           }
         ]
       }
