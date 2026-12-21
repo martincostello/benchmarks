@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797855848408,
+  "lastUpdated": 1797855866278,
   "repoUrl": "https://github.com/martincostello/website",
   "entries": {
     "Website": [
@@ -80119,6 +80119,71 @@
             "unit": "ns",
             "range": "± 4142.433713582885",
             "bytesAllocated": 12578
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "martincostello"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "336af036ed91f70d86817e770409c3d9d8ae2011",
+          "message": "Fix Lighthouse audit violations (#3927)\n\n- Load the stylesheets in the head to remove the layout shift.\n- Preload the Google Fonts stylesheet imported by Bootswatch.\n- Prioritise the image on the About page instead of lazy-loading it.\n- Lazy-load the Stack Overflow flair.",
+          "timestamp": "2026-12-21T12:18:34Z",
+          "url": "https://github.com/martincostello/website/commit/336af036ed91f70d86817e770409c3d9d8ae2011"
+        },
+        "date": 1797855866278,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.Website.Benchmarks.WebsiteBenchmarks.Root",
+            "value": 91284.47649383545,
+            "unit": "ns",
+            "range": "± 2823.73566826563",
+            "bytesAllocated": 26810
+          },
+          {
+            "name": "MartinCostello.Website.Benchmarks.WebsiteBenchmarks.About",
+            "value": 82641.35518101284,
+            "unit": "ns",
+            "range": "± 1348.5320575855098",
+            "bytesAllocated": 27518
+          },
+          {
+            "name": "MartinCostello.Website.Benchmarks.WebsiteBenchmarks.Projects",
+            "value": 109963.63818359375,
+            "unit": "ns",
+            "range": "± 1774.945054142098",
+            "bytesAllocated": 50067
+          },
+          {
+            "name": "MartinCostello.Website.Benchmarks.WebsiteBenchmarks.Tools",
+            "value": 90808.58422133501,
+            "unit": "ns",
+            "range": "± 1805.1877435706356",
+            "bytesAllocated": 35044
+          },
+          {
+            "name": "MartinCostello.Website.Benchmarks.WebsiteBenchmarks.Version",
+            "value": 72276.72785533559,
+            "unit": "ns",
+            "range": "± 1720.0356600310643",
+            "bytesAllocated": 12600
           }
         ]
       }
