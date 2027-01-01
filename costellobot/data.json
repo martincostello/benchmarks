@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798797055725,
+  "lastUpdated": 1798815995172,
   "repoUrl": "https://github.com/martincostello/costellobot",
   "entries": {
     "Costellobot": [
@@ -90999,6 +90999,57 @@
             "unit": "ns",
             "range": "± 3145.9465471112876",
             "bytesAllocated": 37523
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "martincostello"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "86c81823a4ee38af939d4871d1eb180232e1a3c5",
+          "message": "Reduce startup cost and unnecessary work (#4282)\n\n- Do not compile cached regular expressions.\n- Publish with ReadyToRun.\n- Stop searching for deliveries at the last page.\n- Query trust store by partition key.",
+          "timestamp": "2027-01-01T15:02:35Z",
+          "url": "https://github.com/martincostello/costellobot/commit/86c81823a4ee38af939d4871d1eb180232e1a3c5"
+        },
+        "date": 1798815995172,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.16.0-preview.2",
+            "DotNetCliVersion": "11.0.101",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V45",
+            "RuntimeVersion": ".NET 11.0.1 (11.0.1, 11.0.126.57004)"
+          }
+        },
+        "benches": [
+          {
+            "name": "MartinCostello.Costellobot.Benchmarks.AppBenchmarks.Root",
+            "value": 203599.3247593471,
+            "unit": "ns",
+            "range": "± 1767.9594513968188",
+            "bytesAllocated": 37874
+          },
+          {
+            "name": "MartinCostello.Costellobot.Benchmarks.AppBenchmarks.Version",
+            "value": 79839.3338470459,
+            "unit": "ns",
+            "range": "± 1990.8089541333586",
+            "bytesAllocated": 17781
+          },
+          {
+            "name": "MartinCostello.Costellobot.Benchmarks.AppBenchmarks.Webhook",
+            "value": 135529.37026367188,
+            "unit": "ns",
+            "range": "± 2357.997026707186",
+            "bytesAllocated": 37543
           }
         ]
       }
